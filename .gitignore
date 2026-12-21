@@ -1,0 +1,13 @@
+/build/
+.DS_Store
+*.app/
+*.dll
+*.exe
+*.log
+.env*
+session
+*.p12
+*.pem
+*.mobileprovision
+*.utm/
+*.qcow2

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>UTM Camera</string>
+	<key>CFBundleExecutable</key>
+	<string>UTMCamera</string>
+	<key>CFBundleIconFile</key>
+	<string>UTMCamera.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>in.spixel.utmcamera</string>
+	<key>CFBundleName</key>
+	<string>UTM Camera</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.1</string>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Connect to your Windows virtual machine using UTM.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Share your MacBook camera with your Windows VM in UTM while sharing is on.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Stream video only to the local UTM Windows guest.</string>
+</dict>
+</plist>

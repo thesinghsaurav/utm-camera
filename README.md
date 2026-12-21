@@ -6,6 +6,12 @@ Use your MacBook camera in the Windows Camera app inside a UTM virtual machine o
 
 Independent project, unaffiliated with UTM. Video only. The current build targets a macOS host and a Windows 11 ARM64 guest. It does not include an iPhone app or an x64 Windows build.
 
+## Downloads
+
+[Download for Mac (Apple silicon)](https://github.com/thesinghsaurav/utm-camera/releases/download/v1.1/UTM-Camera-macOS-arm64.zip) · [Download for Windows 11 ARM64](https://github.com/thesinghsaurav/utm-camera/releases/download/v1.1/UTM-Camera-Windows-arm64.zip)
+
+Download both archives. Extract the Mac app into Applications and unpack the Windows ZIP inside your VM. Skip the build instructions and start at [Windows setup](#set-up-windows-once) step 1, then proceed to step 3 using the extracted files. See the [release notes and checksums](https://github.com/thesinghsaurav/utm-camera/releases/tag/v1.1) for signing and testing limitations.
+
 ## Build on your Mac
 
 Install Xcode Command Line Tools and extract the macOS distribution of [LLVM-MinGW](https://github.com/mstorsjo/llvm-mingw/releases). Run from the repository root.
